@@ -1,0 +1,6 @@
+node_modules/
+.env
+ca.pem
+before-relational.sql
+.venv/
+mobile-local/

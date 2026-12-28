@@ -1,0 +1,1 @@
+ALTER TABLE settings ADD COLUMN signature_name VARCHAR(512), ADD COLUMN signature_type VARCHAR(128), ADD COLUMN signature_bytes MEDIUMBLOB, ADD COLUMN seal_name VARCHAR(512), ADD COLUMN seal_type VARCHAR(128), ADD COLUMN seal_bytes MEDIUMBLOB;

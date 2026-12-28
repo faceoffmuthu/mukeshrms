@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --color-navy: #22243a;
+  --color-royal: #6355ad;
+  --color-violet-deep: #574b9e;
+  --color-violet-mid: #7263bd;
+  --color-coral: #f45b89;
+  --color-coral-light: #ff7a9e;
+  --color-coral-soft: #fde7ef;
+  --color-canvas: #f5f6fb;
+  --color-shell: #cfd7ea;
+  --color-ink: #22243a;
+  --color-muted: #7f879e;
+  --color-line: #e6e9f4;
+}
+
+@layer base {
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+    overscroll-behavior: none;
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    cursor: default;
+    -webkit-user-select: none;
+    user-select: none;
+    caret-color: transparent;
+    @apply bg-[#F8F9FD] text-ink font-sans text-sm dark:bg-[#111221] dark:text-[#EEF0FA];
+  }
+  input, textarea, [contenteditable="true"] {
+    caret-color: auto;
+    -webkit-user-select: text;
+    user-select: text;
+  }
+  .profile-page :is(input:not([type]), input[type="text"], input[type="email"], input[type="tel"], input[type="url"], input[type="number"], textarea, [contenteditable="true"]):read-write {
+    cursor: text;
+    caret-color: currentColor;
+  }
+  .profile-page :is(select, input[type="file"], input[type="date"], input[type="checkbox"], input[type="radio"]):enabled,
+  .profile-page input::file-selector-button {
+    cursor: pointer;
+  }
+  a[href], summary {
+    cursor: pointer;
+  }
+  button:enabled {
+    cursor: pointer;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.dark {
+  color-scheme: dark;
+  --color-canvas: #16182b;
+  --color-ink: #eef0fa;
+  --color-muted: #a4abc4;
+  --color-line: #2a2c46;
+}
+.dark .text-navy {
+  color: #ffffff;
+}
+.dark .text-royal {
+  color: #b4a6ff;
+}
+.dark .bg-blue-50 {
+  background-color: rgba(99, 85, 173, 0.2);
+}
+.dark .text-blue-900,
+.dark .text-blue-800 {
+  color: #dfd9ff;
+}

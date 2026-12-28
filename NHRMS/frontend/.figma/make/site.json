@@ -1,0 +1,11 @@
+{
+  "title": "NHRMS",
+  "description": "Manage employees, payroll, attendance, recruitment, and projects in one role-based HRMS built for software companies, with clear insights for owners, HR teams, and employees.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

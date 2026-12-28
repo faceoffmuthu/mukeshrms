@@ -1,0 +1,9 @@
+.git
+**/node_modules
+**/.venv
+**/.env
+**/mobile-local
+**/dist
+backend/ca.pem
+backend/before-relational.sql
+backend/*-test.mjs
